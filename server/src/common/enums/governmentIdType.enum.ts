@@ -1,0 +1,18 @@
+export enum GovernmentIdType {
+  PHILSYS = 'PhilSys ID',
+  PASSPORT = 'Passport',
+  DRIVER_LICENSE = 'Driver’s License',
+  PRC = 'PRC ID',
+  UMID = 'UMID',
+  VOTER = 'Voter’s ID',
+  POSTAL = 'Postal ID',
+  SSS = 'SSS ID',
+  GSIS = 'GSIS eCard',
+  OWWA = 'OWWA ID',
+  OFW_ECARD = 'OFW eCard',
+  SENIOR = 'Senior Citizen ID',
+  PWD = 'PWD ID',
+  FIREARMS = 'Firearms License ID',
+  ACR = 'Alien Certificate of Registration',
+  PHILHEALTH = 'PhilHealth ID',
+}

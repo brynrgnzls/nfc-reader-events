@@ -1,0 +1,148 @@
+import type { Api, Event, Log } from "./types"
+
+export const mockApis: Api[] = [
+  {
+    id: "1",
+    name: "User API",
+    url: "https://api.example.com/users",
+    description: "Manages user accounts and profiles",
+    startDate: "2024-01-15T00:00:00Z",
+    endDate: "2025-12-31T00:00:00Z",
+    isActive: true,
+    createdAt: "2024-01-15T00:00:00Z",
+    updatedAt: "2024-01-15T00:00:00Z",
+  },
+  {
+    id: "2",
+    name: "Product API",
+    url: "https://api.example.com/products",
+    description: "Handles product catalog and inventory",
+    startDate: "2024-02-01T00:00:00Z",
+    endDate: "2025-12-31T00:00:00Z",
+    isActive: true,
+    createdAt: "2024-02-01T00:00:00Z",
+    updatedAt: "2024-02-01T00:00:00Z",
+  },
+  {
+    id: "3",
+    name: "Payment API",
+    url: "https://api.example.com/payments",
+    description: "Processes payments and transactions",
+    startDate: "2024-03-10T00:00:00Z",
+    endDate: "2025-12-31T00:00:00Z",
+    isActive: false,
+    createdAt: "2024-03-10T00:00:00Z",
+    updatedAt: "2024-03-10T00:00:00Z",
+  },
+  {
+    id: "4",
+    name: "Analytics API",
+    url: "https://api.example.com/analytics",
+    description: "Provides analytics and reporting",
+    startDate: "2024-04-05T00:00:00Z",
+    endDate: "2025-12-31T00:00:00Z",
+    isActive: true,
+    createdAt: "2024-04-05T00:00:00Z",
+    updatedAt: "2024-04-05T00:00:00Z",
+  },
+  {
+    id: "5",
+    name: "Notification API",
+    url: "https://api.example.com/notifications",
+    description: "Sends notifications and alerts",
+    startDate: "2024-05-12T00:00:00Z",
+    endDate: "2025-12-31T00:00:00Z",
+    isActive: true,
+    createdAt: "2024-05-12T00:00:00Z",
+    updatedAt: "2024-05-12T00:00:00Z",
+  },
+]
+
+export const mockEvents: Event[] = [
+  {
+    id: "1",
+    name: "User Registration",
+    url: "https://example.com/events/user-registration",
+    description: "Triggered when a new user registers",
+    createdAt: "2024-01-20T10:30:00Z",
+  },
+  {
+    id: "2",
+    name: "Payment Completed",
+    url: "https://example.com/events/payment-completed",
+    description: "Triggered when a payment is completed",
+    createdAt: "2024-02-15T14:45:00Z",
+  },
+  {
+    id: "3",
+    name: "Order Shipped",
+    url: "https://example.com/events/order-shipped",
+    description: "Triggered when an order is shipped",
+    createdAt: "2024-03-08T09:15:00Z",
+  },
+  {
+    id: "4",
+    name: "Product Updated",
+    url: "https://example.com/events/product-updated",
+    description: "Triggered when a product is updated",
+    createdAt: "2024-04-22T16:20:00Z",
+  },
+  {
+    id: "5",
+    name: "User Deleted",
+    url: "https://example.com/events/user-deleted",
+    description: "Triggered when a user account is deleted",
+    createdAt: "2024-05-10T11:00:00Z",
+  },
+]
+
+export const mockLogs: Log[] = [
+  {
+    id: "1",
+    type: "info",
+    message: "User API endpoint accessed successfully",
+    timestamp: "2024-10-18T10:30:00Z",
+  },
+  {
+    id: "2",
+    type: "warning",
+    message: "Payment API response time exceeded threshold",
+    timestamp: "2024-10-18T10:25:00Z",
+  },
+  {
+    id: "3",
+    type: "error",
+    message: "Database connection timeout on Analytics API",
+    timestamp: "2024-10-18T10:20:00Z",
+  },
+  {
+    id: "4",
+    type: "info",
+    message: "New event webhook registered: Order Shipped",
+    timestamp: "2024-10-18T10:15:00Z",
+  },
+  {
+    id: "5",
+    type: "warning",
+    message: "High memory usage detected on server",
+    timestamp: "2024-10-18T10:10:00Z",
+  },
+  {
+    id: "6",
+    type: "info",
+    message: "Scheduled backup completed successfully",
+    timestamp: "2024-10-18T10:05:00Z",
+  },
+  {
+    id: "7",
+    type: "error",
+    message: "Failed to send notification to user email",
+    timestamp: "2024-10-18T10:00:00Z",
+  },
+  {
+    id: "8",
+    type: "info",
+    message: "API rate limit reset for all endpoints",
+    timestamp: "2024-10-18T09:55:00Z",
+  },
+]
